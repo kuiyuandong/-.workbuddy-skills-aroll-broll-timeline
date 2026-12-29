@@ -38,9 +38,11 @@ aroll-broll-timeline/
 | 转场直接在段尾追加时长 | 重叠式 xfade，相邻段各多取 `T` 秒 |
 | 凭能量低就裁掉开头 / 卡壳 | 单独转录确认内容 + RMS 包络定切点 |
 | 凭编码判断时间戳是否完好 | 查 `creation_time` 与 `wxMeta` |
+| 所有 B-roll 强制打白板 | 仅在无时钟、随机文件名、地标难辨时启用段首白板（「编号+场景名称」，举 1–2 秒）；抽首帧建映射，剪辑跳过白板 |
 
 ## 适用边界
 
 - ✅ 一镜到底实拍口播 + 多景点/多场景纯画面
 - 图片组 + SRT 生成视频 → `douyin-image-srt-video`
 - 文字稿 + TTS 驱动竖屏短视频 → `audio-first-shorts`
+- 成片按字幕锚点抽帧验收 → 配合 `subtitle-frame-qc`（20%/50%/80% 抽帧 + `semantic_review.csv`）
