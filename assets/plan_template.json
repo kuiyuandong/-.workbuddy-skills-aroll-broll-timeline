@@ -1,0 +1,33 @@
+{
+  "_说明": "复制本模板并替换为真实数据；cues 与 shots 必须首尾无缝衔接，main_audio.segments 总长须等于 cues 总时长。transition 写在「本镜头与下一镜头之间」。",
+  "main_audio": {
+    "path": "E:/举例/A_roll_口播/AR01_完整一镜到底.mp4",
+    "segments": [
+      {"start": 14.00, "end": 74.95},
+      {"start": 77.15, "end": 103.50}
+    ]
+  },
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "crf": 20,
+  "subtitle": {
+    "enabled": true,
+    "font": "Microsoft YaHei",
+    "size": 52,
+    "margin_v": 190,
+    "alignment": 2,
+    "max_chars": 17
+  },
+  "cues": [
+    {"start": 0.00, "end": 3.08, "text": "这里山环水绕，空气清新"},
+    {"start": 3.08, "end": 4.60, "text": "远离城市的喧嚣"},
+    {"start": 4.60, "end": 7.84, "text": "就像藏在大山里的一处世外桃源"}
+  ],
+  "shots": [
+    {"start": 0.00, "end": 3.08, "source": "E:/举例/B_roll_空镜/IMG_3478.mp4", "seek": 0.60, "desc": "山庄全景与雪地栈道", "transition": {"type": "fade", "dur": 0.30}},
+    {"start": 3.08, "end": 4.60, "source": "E:/举例/B_roll_空镜/IMG_3482.mp4", "seek": 0.60, "desc": "雪树与山庄建筑", "transition": {"type": "smoothleft", "dur": 0.30}},
+    {"start": 4.60, "end": 7.84, "source": "E:/举例/B_roll_空镜/01f52a69.mp4", "seek": 0.60, "desc": "锅中炖肉热气特写", "transition": {"type": "fade", "dur": 0.14}}
+  ],
+  "output": "E:/举例/成片/成片.mp4",
+  "report": "E:/举例/成片/核验表.csv"
+}
